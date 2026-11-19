@@ -1,0 +1,35 @@
+{
+  "store": "krillix-store.myshopify.com",
+  "store_currency": "CZK",
+  "usd_to_store_currency": 23.0,
+  "pricing": {
+    "markup_multiplier": 2.5,
+    "min_profit_usd": 6.0,
+    "price_ending": 0.99,
+    "include_shipping_in_cost": true
+  },
+  "sourcing": {
+    "max_products_per_run": 10,
+    "min_stock_per_warehouse": 20,
+    "max_cost_usd": 60,
+    "min_cost_usd": 3,
+    "keywords": ["led lamp", "pet toy", "phone holder"]
+  },
+  "regions": {
+    "US": {
+      "warehouse_countries": ["US"],
+      "market_catalog_ids": ["gid://shopify/MarketCatalog/199365263707"],
+      "tag": "wh-us"
+    },
+    "EU": {
+      "warehouse_countries": ["DE", "NL", "PL", "FR", "IT", "ES", "CZ", "GB"],
+      "market_catalog_ids": [
+        "gid://shopify/MarketCatalog/198502613339",
+        "gid://shopify/MarketCatalog/199365329243"
+      ],
+      "tag": "wh-eu"
+    }
+  },
+  "publish_status": "ACTIVE",
+  "suppliers": ["cj"]
+}
